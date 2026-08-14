@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Personal portfolio website showcasing skills, projects, education and experience.">
+
+    <meta name="keywords"
+          content="portfolio, web developer, cybersecurity, Python, HTML, CSS, JavaScript">
+
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+
+    <title>Nivedha Pandian | Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">
+    Skip to main content
+</a>
+
+<header class="site-header">
+    <div class="container header-container">
+
+        <a class="logo" href="index.html" aria-label="Go to homepage">
+            Nivedha Pandian
+        </a>
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+            aria-label="Open navigation menu">
+            ☰
+        </button>
+
+        <nav id="primary-navigation"
+             class="main-navigation"
+             aria-label="Main navigation">
+
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </div>
+</header>
+
+<main id="main-content">
+
+    <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <p class="eyebrow">Welcome to my portfolio</p>
+
+                <h1 id="hero-title">
+                    Hi, I'm <span>Nivedha Pandian</span>
+                </h1>
+
+                <p class="hero-description">
+                    A passionate student and aspiring technology professional
+                    interested in web development, cybersecurity and
+                    programming.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="button primary-button"
+                       href="projects.html">
+                        View My Projects
+                    </a>
+
+                    <a class="button secondary-button"
+                       href="contact.html">
+                        Contact Me
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-card" aria-label="Professional introduction">
+
+                <div class="profile-placeholder" aria-hidden="true">
+                    YN
+                </div>
+
+                <h2>Student Developer</h2>
+
+                <p>
+                    Learning. Building. Improving.
+                </p>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="section" aria-labelledby="skills-title">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">What I do</p>
+
+                <h2 id="skills-title">
+                    Skills & Interests
+                </h2>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <span class="card-icon" aria-hidden="true">💻</span>
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        Building responsive and accessible websites
+                        using HTML, CSS and JavaScript.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <span class="card-icon" aria-hidden="true">🔐</span>
+
+                    <h3>Cybersecurity</h3>
+
+                    <p>
+                        Exploring network security, ethical security
+                        practices and cybersecurity concepts.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <span class="card-icon" aria-hidden="true">🐍</span>
+
+                    <h3>Python</h3>
+
+                    <p>
+                        Developing programming knowledge with Python
+                        and applying it to practical projects.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="section section-alt"
+             aria-labelledby="cta-title">
+
+        <div class="container cta">
+
+            <h2 id="cta-title">
+                Let's build something useful.
+            </h2>
+
+            <p>
+                Explore my projects or get in touch with me.
+            </p>
+
+            <a class="button primary-button"
+               href="contact.html">
+                Get In Touch
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <h2>Your Name</h2>
+
+            <p>
+                Student Developer & Technology Enthusiast
+            </p>
+        </div>
+
+        <nav aria-label="Footer navigation">
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </div>
+
+    <div class="container copyright">
+        <p>
+            &copy; <span id="current-year"></span> Your Name.
+            All rights reserved.
+        </p>
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

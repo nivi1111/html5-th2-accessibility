@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Contact Your Name through the accessible portfolio contact form.">
+
+    <meta name="keywords"
+          content="contact, portfolio, developer, student">
+
+    <meta name="author"
+          content="Nivedha Pandian">
+
+    <meta name="robots"
+          content="index, follow">
+
+    <title>Contact | Nivedha Pandian</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<a class="skip-link"
+   href="#main-content">
+    Skip to main content
+</a>
+
+
+<header class="site-header">
+
+    <div class="container header-container">
+
+        <a class="logo"
+           href="index.html"
+           aria-label="Go to homepage">
+            YourName
+        </a>
+
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+            aria-label="Open navigation menu">
+            ☰
+        </button>
+
+
+        <nav id="primary-navigation"
+             class="main-navigation"
+             aria-label="Main navigation">
+
+            <ul>
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="projects.html">
+                        Projects
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html"
+                       aria-current="page">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main id="main-content">
+
+
+    <section class="page-header"
+             aria-labelledby="page-title">
+
+        <div class="container">
+
+            <p class="eyebrow">
+                Get in touch
+            </p>
+
+            <h1 id="page-title">
+                Contact Me
+            </h1>
+
+            <p>
+                Have a question or want to discuss a project?
+                Send me a message.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <section class="section"
+             aria-labelledby="contact-section-title">
+
+        <div class="container contact-grid">
+
+
+            <div class="contact-information">
+
+                <h2 id="contact-section-title">
+                    Let's Connect
+                </h2>
+
+                <p>
+                    I'm always interested in learning,
+                    collaborating and discussing technology.
+                </p>
+
+
+                <address>
+
+                    <div class="contact-item">
+
+                        <span aria-hidden="true">
+                            ✉
+                        </span>
+
+                        <div>
+
+                            <strong>Email</strong>
+
+                            <a href="mailto:nivedhapandian11@gmail.com">
+                                 nivedhapandian11@gmail.com
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span aria-hidden="true">
+                            📍
+                        </span>
+
+                        <div>
+
+                            <strong>Location</strong>
+
+                            <span>India</span>
+
+                        </div>
+
+                    </div>
+
+                </address>
+
+            </div>
+
+
+            <div class="form-container">
+
+                <form id="contact-form"
+                      action="#"
+                      method="post"
+                      aria-labelledby="form-title"
+                      novalidate>
+
+                    <h2 id="form-title">
+                        Send a Message
+                    </h2>
+
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            autocomplete="name"
+                            required
+                            aria-required="true"
+                            minlength="2">
+
+                        <span class="error-message"
+                              id="name-error"
+                              aria-live="polite">
+                        </span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            autocomplete="email"
+                            required
+                            aria-required="true">
+
+                        <span class="error-message"
+                              id="email-error"
+                              aria-live="polite">
+                        </span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            required
+                            aria-required="true"
+                            minlength="3">
+
+                        <span class="error-message"
+                              id="subject-error"
+                              aria-live="polite">
+                        </span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="7"
+                            required
+                            aria-required="true"
+                            minlength="10"></textarea>
+
+                        <span class="error-message"
+                              id="message-error"
+                              aria-live="polite">
+                        </span>
+
+                    </div>
+
+
+                    <button
+                        class="button primary-button"
+                        type="submit">
+                        Send Message
+                    </button>
+
+
+                    <p id="form-status"
+                       class="form-status"
+                       role="status"
+                       aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <div>
+
+            <h2>Nivedha Pandian</h2>
+
+            <p>
+                Student Developer & Technology Enthusiast
+            </p>
+
+        </div>
+
+
+        <nav aria-label="Footer navigation">
+
+            <ul class="footer-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+
+    <div class="container copyright">
+
+        <p>
+            &copy; <span id="current-year"></span>
+            Nivedha Pandian. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
